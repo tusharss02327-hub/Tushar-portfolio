@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tushar Jangir · Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="faviconn.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=32" />
+  </head>
+  <body>
+    <!-- fades out on load so arriving from the ball's white flash is seamless -->
+    <div class="page-in" aria-hidden="true"></div>
+
+    <!-- ============ THE PAGE ============ -->
+    <main id="info" class="view is-active">
+      <!-- ambient sky: drifting clouds pinned to the top of the view -->
+      <div class="scene" aria-hidden="true">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+        <span class="cloud c3"></span>
+        <span class="cloud c4"></span>
+      </div>
+
+      <div class="site">
+        <div class="site-top">
+          <a href="index.html" class="pdx-back" aria-label="Back to grass">
+            <span class="pdx-back-arrow">←</span> Back to Grass
+          </a>
+        </div>
+
+        <!-- left: profile sidebar -->
+        <aside class="side">
+          <div class="side-tag">
+            <span class="mini-ball"></span>Pokémon Details
+          </div>
+          <div class="side-hero">
+            <!-- standing trainer: save your PNG as avatar.png in the project folder -->
+            <div class="side-shadow" aria-hidden="true"></div>
+            <img
+              class="side-avatar"
+              src="anime-2.png"
+              alt="Tushar Jangir"
+              onload="
+                var p = document.getElementById('tcgPhoto');
+                if (p) {
+                  p.style.display = 'none';
+                }
+              "
+              onerror="this.remove()"
+            />
+            <div class="pdx-photo" id="tcgPhoto"><span>★</span></div>
+            <div class="side-stats" aria-hidden="true">
+              <span class="side-stat ht"><i>HT</i>5'9"</span>
+              <span class="side-stat wt"><i>WT</i>69 kg</span>
+            </div>
+          </div>
+          <h1 class="side-name">Tushar Jangir</h1>
+          <p class="side-role">Web Developer · Designer</p>
+          <p class="side-tagline">
+            Building websites by day, levelling up by night.
+          </p>
+
+          <div class="side-facts">
+            <span><i>📍</i>Jaipur, India</span>
+          </div>
+
+          <div class="side-block">
+            <span class="side-label">Skills</span>
+            <div class="pdx-chips side-chips">
+              <span class="pdx-chip">HTML5 / CSS3</span>
+              <span class="pdx-chip">JavaScript</span>
+              <span class="pdx-chip">Bootstrap & Tailwind CSS</span>
+              <span class="pdx-chip">UI/UX Design</span>
+              <span class="pdx-chip">Shopify</span>
+              <span class="pdx-chip">Wordpress</span>
+              <span class="pdx-chip"> WooCommerce</span>
+              <span class="pdx-chip">AI tools</span>
+
+              <span class="pdx-chip"
+                >tools controls - git & github | Figma | Canva | Photoshop |
+                Firebase | Supabase</span
+              >
+            </div>
+          </div>
+
+          <div class="side-block">
+            <span class="side-label">Links</span>
+            <div class="side-links">
+              <a
+                href="https://www.linkedin.com/in/tusharwebdev/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn <span>↗</span></a
+              >
+              <a href="mailto:tusharss02327@gmail">Email <span>↗</span></a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- right: content (stacked sections) -->
+        <section class="main">
+          <!-- About -->
+          <section class="sec">
+            <h2 class="sec-title">About</h2>
+            <p class="pdx-lead">
+              heyyy i'm Tushar — 20, chronically online, and somehow also a Web
+              Developer?? plot twist of the century fr.
+            </p>
+            <p class="pdx-lead" style="margin-top: 16px">
+              currently building stuff as a Shopify Dev for a wellness brand,
+              turning "this looks impossible" into "wait that actually works" —
+              no cap, it's giving problem-solver energy.
+            </p>
+            <p class="pdx-lead" style="margin-top: 16px">
+              outside of code i'm obsessed with fashion, making content, and
+              vibing with anything remotely creative. tech is the 9-to-5, but
+              fashion + content are the main character arc fr fr.
+            </p>
+            <p class="pdx-lead" style="margin-top: 16px">
+              basically just a guy trying to build cool things, dress well, and
+              not let adulting ruin the whole vibe. it's giving balance
+              (sometimes).
+            </p>
+            <p class="pdx-lead" style="margin-top: 16px">
+              wanna yap or collab? slide into my inbox —
+              <a href="mailto:tusharss02327@gmail.com"
+                >tusharss02327@gmail.com</a
+              >.
+            </p>
+          </section>
+
+          <!-- Experience (company list ← → details) -->
+          <section class="sec">
+            <h2 class="sec-title">Experience</h2>
+            <div class="xp" id="xp">
+              <div class="xp-tabs" role="tablist">
+                <button class="xp-co is-active" data-co="0">
+                  The Wellness shop
+                </button>
+                <button class="xp-co" data-co="1">SGA Marketing Agency</button>
+                <button class="xp-co" data-co="2">
+                  freelance and Client work
+                </button>
+              </div>
+              <div class="xp-details">
+                <div class="xp-detail is-active" data-co="0">
+                  <h4>Shopify Dev <span>@ The Wellness shop</span></h4>
+                  <p class="xp-date">Aug 2026 - Present · Jaipur</p>
+                  <ul>
+                    <li>
+                      Currently working on smoothening the merchant onboarding
+                      journey.
+                    </li>
+                    <li>
+                      Worked on an enterprise shopify solution, enabling the
+                      brand to scale their operations and improve customer
+                      experience.
+                    </li>
+                  </ul>
+                </div>
+                <div class="xp-detail" data-co="1">
+                  <h4>
+                    Frontend Developer <span>@ SGA Marketing Agency</span>
+                  </h4>
+                  <p class="xp-date">Mar 2025 - Aug 2026 · Churu, Rajasthan</p>
+                  <ul>
+                    <li>
+                      Built and maintained websites for clients across various
+                      industries, ensuring responsive design and optimal user
+                      experience.
+                    </li>
+                    <li>
+                      Collaborated with designers and backend developers to
+                      implement new features and improve website performance.
+                    </li>
+                    <li>
+                      Learned good culture isn't a perk; it's what makes hard
+                      work sustainable.
+                    </li>
+                  </ul>
+                </div>
+                <div class="xp-detail" data-co="2">
+                  <h4>
+                    Website Developer <span>freelance and Client work</span>
+                  </h4>
+                  <p class="xp-date">fab 2025 · Remote</p>
+                  <ul>
+                    <li>
+                      Built and maintained websites for clients across various
+                      industries, ensuring responsive design and optimal user
+                      experience.
+                    </li>
+                    <li>
+                      Collaborated with designers and backend developers to
+                      implement new features and improve website performance.
+                    </li>
+                    <li>
+                      Learned good culture isn't a perk; it's what makes hard
+                      work sustainable.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Projects -->
+          <section class="sec">
+            <h2 class="sec-title">Side Quests</h2>
+            <div class="pdx-projects">
+              <a
+                class="pdx-proj"
+                href="https://www.instagram.com/tu.sharss/"
+                target="_blank"
+                rel="noopener"
+              >
+                <div>
+                  <h4>Instagram</h4>
+                  <p>My main character arc, aka P0.</p>
+                </div>
+                <span class="pdx-proj-arrow">↗</span>
+              </a>
+              <a
+                class="pdx-proj"
+                href="mailto:tusharjan22@gmail.com"
+                target="_blank"
+                rel="noopener"
+              >
+                <div>
+                  <h4>Email</h4>
+                  <p>
+                    Best way to reach me for freelance projects, collabs, or
+                    just a friendly chat.
+                  </p>
+                </div>
+                <span class="pdx-proj-arrow">↗</span>
+              </a>
+              <a
+                class="pdx-proj"
+                href="https://github.com/tusharss02327-hub"
+                target="_blank"
+                rel="noopener"
+              >
+                <div>
+                  <h4>Github</h4>
+                  <p>I'm new here.</p>
+                </div>
+                <span class="pdx-proj-arrow">↗</span>
+              </a>
+              <a
+                class="pdx-proj"
+                href="www.linkedin.com/in/tusharwebdev"
+                target="_blank"
+                rel="noopener"
+              >
+                <div>
+                  <h4>LinkedIn</h4>
+                  <p>
+                    My professional network — updates on what I'm building and
+                    who I'm working with.
+                  </p>
+                </div>
+                <span class="pdx-proj-arrow">↗</span>
+              </a>
+            </div>
+          </section>
+        </section>
+      </div>
+
+      <!-- playful footer: drop a Pokémon into the crowd -->
+      <footer class="pfoot">
+        <div class="pfoot-cta">
+          <p class="pfoot-title">Gotta catch 'em all</p>
+          <p class="pfoot-sub">
+            Every visitor leaves a Pokémon behind. Add yours to the crowd.
+          </p>
+          <button id="pfootBtn" class="pfoot-btn">＋ Drop a Pokémon</button>
+          <span id="pfootCount" class="pfoot-count">…</span>
+        </div>
+        <div class="pfoot-stage" id="pfootStage"></div>
+        <div class="pfoot-ground" aria-hidden="true"></div>
+      </footer>
+
+      <!-- legal / fan-work disclaimer -->
+      <footer class="legal">
+        <p>
+          Pokémon © Nintendo, Game&nbsp;Freak &amp;
+          The&nbsp;Pokémon&nbsp;Company. An unofficial fan project.
+        </p>
+        <p>
+          © 2026 Tushar Jangir . Writing, art &amp; code are mine, made with
+          love. No personal data collected.
+        </p>
+        <p class="legal-sign">Tushar 💛</p>
+      </footer>
+    </main>
+
+    <script src="script.js?v=32"></script>
+  </body>
+</html>
